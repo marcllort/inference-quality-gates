@@ -1,0 +1,25 @@
+{
+  "utc": "2026-12-17T16:20:38+00:00",
+  "version": "dispatch-1",
+  "profile": "gsq-iq3",
+  "mode": "schema",
+  "layout": "separate",
+  "schedule": [
+    [
+      1,
+      4
+    ],
+    [
+      4,
+      1
+    ]
+  ],
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "driver": "615.78.08",
+  "power_limit_w": 275.0,
+  "files": {
+    "evaluate.py": "0fae7702ce3b84ac7e5044b50da0892cc13834f0db101bedb86e3dd4971d34c4",
+    "cases.py": "1e1c0c5c62e2607f491143e2268db17246a5c7d342e9ae090f8225594a6b90a0",
+    "load_eval.py": "e710d79659d494aa5f195d2c5f61c2190d5d052307e0e00f90afa69d743f8eae"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "prompt": {
+    "raw": "SKIP",
+    "reason": "stop",
+    "elapsed_ms": 471.441,
+    "prompt_tokens": 32,
+    "completion_tokens": 2,
+    "cached": 0,
+    "build": "b12987-ef708d40d"
+  },
+  "schema": {
+    "raw": "{\"state\":\"ready\"}",
+    "reason": "stop",
+    "elapsed_ms": 372.427,
+    "prompt_tokens": 32,
+    "completion_tokens": 10,
+    "cached": 0,
+    "build": "b12987-ef708d40d"
+  }
+}

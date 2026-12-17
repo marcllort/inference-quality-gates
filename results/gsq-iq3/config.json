@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-17T16:03:12+00:00",
+  "version": "dispatch-1",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "power_limit_w": 275.0,
+  "driver": "615.78.08",
+  "profile": "gsq-iq3",
+  "gpu_mib": 17101,
+  "core_c": 65,
+  "files": {
+    "evaluate.py": "0fae7702ce3b84ac7e5044b50da0892cc13834f0db101bedb86e3dd4971d34c4",
+    "cases.py": "1e1c0c5c62e2607f491143e2268db17246a5c7d342e9ae090f8225594a6b90a0"
+  }
+}
