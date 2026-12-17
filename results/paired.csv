@@ -1,0 +1,5 @@
+baseline,candidate,pairs,gained,lost,unchanged,delta_pp,low_pp,high_pp,mcnemar_p
+gsq-iq3/prompt,gsq-iq3/schema,144,0,0,144,0,0.0,0.0,1.0
+ud-iq4/prompt,ud-iq4/schema,144,0,0,144,0,0.0,0.0,1.0
+gsq-iq3/prompt,ud-iq4/prompt,144,2,8,134,-4.16666667,-8.33333333,0.0,0.109375
+gsq-iq3/schema,ud-iq4/schema,144,2,8,134,-4.16666667,-8.33333333,0.0,0.109375

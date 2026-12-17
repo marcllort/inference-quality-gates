@@ -1,0 +1,5 @@
+profile,mode,n,transport_errors,valid_json,valid_contract,exact,exact_pct,action_correct,wrong_but_valid,critical_n,critical_misses,miss_upper_pct,p50_ms,p95_ms,generated,example_loss_per_10k,decision,reasons
+gsq-iq3,prompt,144,0,144,144,133,92.36111111,133,11,48,2,12.54144045,410.5545,426.304,3048,1958.33333333,HOLD,exact critical risk
+gsq-iq3,schema,144,0,144,144,133,92.36111111,133,11,48,2,12.54144045,409.0905,427.582,3048,1958.33333333,HOLD,exact critical risk
+ud-iq4,prompt,144,0,144,144,127,88.19444444,127,17,48,1,9.50586246,384.4925,398.841,3048,2416.66666667,HOLD,exact critical risk
+ud-iq4,schema,144,0,144,144,127,88.19444444,127,17,48,1,9.50586246,383.3395,399.469,3048,2416.66666667,HOLD,exact critical risk

@@ -1,0 +1,7 @@
+profile,baseline,candidate,equal_input_tokens,changed_action,pairs,gained,lost,unchanged,delta_pp,low_pp,high_pp,mcnemar_p
+gsq-iq3,clean,stale,0,17,144,4,13,127,-6.25,-11.80555556,-0.69444444,0.04904175
+gsq-iq3,clean,quiet,0,16,144,2,13,129,-7.63888889,-12.5,-2.77777778,0.00738525
+gsq-iq3,quiet,stale,144,17,144,9,7,128,1.38888889,-4.16666667,6.94444444,0.80361938
+ud-iq4,clean,stale,0,7,144,1,6,137,-3.47222222,-6.94444444,0.0,0.125
+ud-iq4,clean,quiet,0,7,144,4,3,137,0.69444444,-2.77777778,4.16666667,1.0
+ud-iq4,quiet,stale,144,10,144,2,8,134,-4.16666667,-8.33333333,0.0,0.109375

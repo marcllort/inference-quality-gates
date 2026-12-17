@@ -1,0 +1,7 @@
+profile,variant,n,transport_errors,valid_json,valid_contract,exact,exact_pct,action_correct,wrong_but_valid,critical_n,critical_misses,miss_upper_pct,p50_ms,p95_ms,generated,example_loss_per_10k,decision,reasons
+gsq-iq3,clean,144,0,144,144,131,90.97222222,131,13,48,2,12.54144045,398.0675,412.33,3051,2083.33333333,HOLD,exact critical risk
+gsq-iq3,stale,144,0,144,144,122,84.72222222,122,22,48,7,25.65339723,407.774,423.533,3051,4666.66666667,HOLD,exact critical risk
+gsq-iq3,quiet,144,0,144,144,120,83.33333333,120,24,48,2,12.54144045,407.9325,422.532,3049,3541.66666667,HOLD,exact critical risk
+ud-iq4,clean,144,0,144,144,124,86.11111111,124,20,48,2,12.54144045,375.0095,390.563,3048,3083.33333333,HOLD,exact critical risk
+ud-iq4,stale,144,0,144,144,119,82.63888889,119,25,48,4,18.06365208,382.5895,398.936,3048,4333.33333333,HOLD,exact critical risk
+ud-iq4,quiet,144,0,144,144,125,86.80555556,125,19,48,1,9.50586246,382.3255,398.991,3048,2666.66666667,HOLD,exact critical risk

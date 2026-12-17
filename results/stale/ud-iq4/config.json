@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-17T16:29:43+00:00",
+  "version": "dispatch-1",
+  "seed": 9400,
+  "profile": "ud-iq4",
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "driver": "615.78.08",
+  "power_limit_w": 275.0,
+  "files": {
+    "stale.py": "a77fa4b9519449fbaf2e03423bf7a7c0f2baa4ac8f9d4f9ec33d1bb7c2a9d0b5",
+    "cases.py": "1e1c0c5c62e2607f491143e2268db17246a5c7d342e9ae090f8225594a6b90a0",
+    "evaluate.py": "0fae7702ce3b84ac7e5044b50da0892cc13834f0db101bedb86e3dd4971d34c4"
+  }
+}
